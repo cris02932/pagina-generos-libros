@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/7c573db52a.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <header>
+        <h1 class="h1">Libroteca</h1>
+        <i class="fa-solid fa-book-open-reader"></i>
+        <button class="b1">Inicio de sesion</button>
+        <button class="b2">registro</button>
+    </header>
+    <hr>
+    <section class="selector">
+        <ul>
+            <li><i class="fa-solid fa-book"></i>Elige tu libro</li>
+            <li><i class="fa-solid fa-check"></i>Revisa disponibilidad</li>
+            <li><i class="fa-solid fa-bag-shopping"></i>Separalo</li>
+            <li><i class="fa-solid fa-truck"></i>Recibelo</li>
+        </ul>
+    </section>
+    <nav class="nav">
+        <h2>Ficcion</h2>
+        <h2>Historicos</h2>
+        <h2>Tecnologia</h2>
+        <h2>Autoayuda</h2>
+        <h2>Poesia</h2>
+    </nav>
+    <aside class="aside">
+        <h1>Todos los libros</h1>
+    </aside>
+    <main class="main">
+        <section class="book-container">
+            <img src="https://web.elkarbanaketa.eus/irudia.cfm?9788466379717m_thumb" alt="">
+            <h2>Cien años de soledad</h2>
+            <p>Gabriela Garcia Marquez</p>
+            <button class="rent-button" id="rentBtn">rentar</button>
+            </img>
+        </section>
+        <section class="book-container">
+            <img src="https://images.cdn3.buscalibre.com/fit-in/360x360/90/53/905322d10841b36aa311dbd5c90d92ed.jpg"
+                alt="">
+            <h2>Rayuela</h2>
+            <p>Julio Cortazar</p>
+            <button class="rent-button" id="rentBtn">rentar</button>
+            </img>
+        </section>
+        <section class="book-container">
+            <img src="data:image/jpeg;base64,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"
+                alt="">
+            <h2>Travesuras de la niña mala</h2>
+            <p>Mario Vargas Llosa</p>
+            <button class="rent-button" id="rentBtn">rentar</button>
+            </img>
+        </section>
+    </main>
+    <footer class="footer">
+        <h2>@Todos los derechos reservados. libroteca</h2>
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
